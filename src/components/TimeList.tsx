@@ -1,3 +1,5 @@
+import { TimePicker } from './TimePicker'
+
 interface Props {
   value: string[]
   onChange: (horarios: string[]) => void
@@ -29,12 +31,7 @@ export function TimeList({ value, onChange }: Props) {
       <ul className="time-items">
         {value.map((h, i) => (
           <li key={`${h}-${i}`} className="time-item">
-            <input
-              type="time"
-              value={h}
-              onChange={(e) => atualizar(i, e.target.value)}
-              required
-            />
+            <TimePicker value={h} onChange={(horario) => atualizar(i, horario)} />
             {value.length > 1 && (
               <button
                 type="button"

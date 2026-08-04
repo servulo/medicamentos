@@ -2,6 +2,8 @@
 
 PWA para controle diário de medicamentos (dados só neste dispositivo).
 
+Documentação completa da aplicação e da infraestrutura (Ubuntu, Caddy, Cloudflare): [docs/SISTEMA.md](docs/SISTEMA.md).
+
 ## Como usar
 
 ```bash
